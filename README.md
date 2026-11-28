@@ -70,6 +70,25 @@ Includes all features from the standalone firmwares below, plus GPS wardriving i
 
 ---
 
+### [OUI-APEX, Luke Switzer's fork of Unified Blue](https://github.com/lukeswitz/oui-spy-unified-blue)
+
+**A community fork with its own app for iPhone, Android and macOS. Beta.**
+
+**Flash from your browser:** [lukeswitz.github.io/oui-spy-unified-blue](https://lukeswitz.github.io/oui-spy-unified-blue/) &middot; **Get the app:** [Android and macOS](https://github.com/lukeswitz/oui-spy-unified-blue/releases/latest) &middot; [iOS and macOS on TestFlight](https://testflight.apple.com/join/5RCKgnJ2)
+
+Built by [Luke Switzer](https://github.com/lukeswitz). The firmware runs the scans on the OUI SPY and other ESP32 boards (XIAO ESP32-S3 and ESP32-C5, ESP32-S3 DevKitC, LilyGO T-Dongle, M5StickC), and the app on your phone runs everything.
+
+- **Detections** of surveillance hardware, trackers and drones, on 2.4 GHz and on 5 GHz with an ESP32-C5 board
+- **Wardriving** with WiGLE export
+- **A mesh:** one manager board linked to the phone and up to six node boards
+- **USB radios on Android:** an RTL-SDR for 315 / 433 / 915 MHz devices and ADS-B aircraft, and USB Wi-Fi adapters
+- **Meshtastic and ATAK** integration
+- **Phone only:** the app also scans with the phone's own radios, with less detail
+
+**Use Cases:** An app-driven OUI SPY with more boards and, on Android, extra radios.
+
+---
+
 
 ### [OUI-SPY Detector](https://github.com/colonelpanichacks/ouispy-detector)
 
